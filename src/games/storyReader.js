@@ -6,7 +6,8 @@ export function renderStoryShelf(stories) {
 
 export function renderStoryPage(story, index) {
   const page = story.pages[index];
+  const speechText = `${page.hanzi}。`;
   return `<div class="game-view reader"><button class="back-button" data-story-shelf>← 回到绘本架</button><div class="game-progress"><span>${escapeHtml(story.name)}</span><strong>${index + 1} / ${story.pages.length}</strong></div>
-    <article class="story-page"><div class="story-scene">${escapeHtml(page.emoji || story.emoji || '✨')}</div><p class="story-pinyin">${escapeHtml(page.pinyin || '')}</p><p class="story-hanzi">${escapeHtml(page.hanzi)}</p></article>
+    <article class="story-page"><div class="story-scene">${escapeHtml(page.emoji || story.emoji || '✨')}</div><p class="story-pinyin">${escapeHtml(page.pinyin || '')}</p><p class="story-hanzi">${escapeHtml(page.hanzi)}</p><button class="voice-button" data-voice-text="${escapeHtml(speechText)}" aria-label="朗读这一页">🔊 朗读这一页</button></article>
     <div class="game-controls"><button class="secondary" data-story-nav="prev" ${index === 0 ? 'disabled' : ''}>上一页</button><button class="primary" data-story-nav="next">${index === story.pages.length - 1 ? '读完啦' : '下一页'}</button></div></div>`;
 }

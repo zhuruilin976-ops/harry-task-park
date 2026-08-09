@@ -12,6 +12,7 @@ import { renderFlashcardPicker, renderFlashcard } from './games/flashcards.js';
 import { createRound, renderMathLevels, renderMathRound } from './games/mathGame.js';
 import { renderStoryShelf, renderStoryPage } from './games/storyReader.js';
 import { renderTracePicker, renderTraceCanvas, mountTraceCanvas } from './games/traceGame.js';
+import { speak, stopSpeaking } from './speech.js';
 
 const app = document.querySelector('#app');
 let state;
@@ -198,6 +199,17 @@ app.addEventListener('click', async (event) => {
   if (tab) { event.preventDefault(); activeTab = tab; game = null; render(); return; }
   if (event.target.closest('[data-game-back]')) { game = null; render(); return; }
 
+  const voiceButton = event.target.closest('[data-voice-text]');
+  if (voiceButton) {
+    event.preventDefault();
+    event.stopPropagation();
+    if (speak(voiceButton.dataset.voiceText)) {
+      voiceButton.classList.add('speaking');
+      window.setTimeout(() => voiceButton.classList.remove('speaking'), 900);
+    } else toast('当前设备的浏览器不支持语音朗读', 'error');
+    return;
+  }
+
   const taskButton = event.target.closest('[data-task-id]');
   if (taskButton) {
     const task = state.tasks[taskButton.dataset.taskGroup].find((item) => item.id === taskButton.dataset.taskId);
@@ -340,8 +352,11 @@ app.addEventListener('change', async (event) => {
 
 app.addEventListener('keydown', (event) => {
   if (event.key === 'Enter' && event.target.matches('#parent-answer')) document.querySelector('#unlock-parent')?.click();
+  if (event.key === 'Enter' && event.target.matches('#reveal-card')) showCard(game.deckIndex, game.cardIndex, true);
   if (event.key === 'Escape') closeModal();
 });
+
+window.addEventListener('pagehide', stopSpeaking);
 
 async function init() {
   state = await loadState();
