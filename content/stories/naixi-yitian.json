@@ -1,0 +1,13 @@
+{
+  "storyId": "naixi-yitian",
+  "name": "奶昔的一天",
+  "emoji": "🐱",
+  "subtitle": "一只小猫发现日常里的小惊喜",
+  "pages": [
+    { "emoji": "🌅", "pinyin": "zǎo shang, nǎi xī xǐng le", "hanzi": "早上，奶昔醒了。阳光在窗边画了一条金色的小路。" },
+    { "emoji": "🥛", "pinyin": "tā hē le yì xiǎo wǎn niú nǎi", "hanzi": "它喝了一小碗牛奶，把胡须也沾成了白色。" },
+    { "emoji": "🦋", "pinyin": "huā yuán lǐ fēi lái yì zhī hú dié", "hanzi": "花园里飞来一只蝴蝶，奶昔轻轻跟在后面。" },
+    { "emoji": "🌧️", "pinyin": "xiǎo yǔ tū rán luò xià lái", "hanzi": "小雨突然落下来。奶昔躲在大叶子下，听见滴答滴答的歌。" },
+    { "emoji": "🏡", "pinyin": "tiān hēi le, nǎi xī huí jiā le", "hanzi": "天黑了，奶昔回到家。原来平常的一天，也藏着好多惊喜。" }
+  ]
+}

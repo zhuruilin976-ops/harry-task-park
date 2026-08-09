@@ -1,0 +1,13 @@
+{
+  "storyId": "yueliang-tuzi",
+  "name": "月亮和小兔",
+  "emoji": "🐇",
+  "subtitle": "一段寻找月亮的温柔旅程",
+  "pages": [
+    { "emoji": "🌙", "pinyin": "xiǎo tù kàn jiàn le yí gè liàng liàng de yuè liang", "hanzi": "小兔看见了一个亮亮的月亮，挂在深蓝色的天空。" },
+    { "emoji": "🌲", "pinyin": "tā pǎo guò sōng shù lín", "hanzi": "它跑过松树林，想看看月亮住在哪里。" },
+    { "emoji": "🏞️", "pinyin": "hé shuǐ lǐ yě yǒu yí gè yuè liang", "hanzi": "河水里也有一个月亮，风一吹，就变成闪闪的银片。" },
+    { "emoji": "🦉", "pinyin": "māo tóu yīng shuō, yuè liang yì zhí péi zhe nǐ", "hanzi": "猫头鹰说：月亮不住在一个地方，它一直陪着赶路的人。" },
+    { "emoji": "🛏️", "pinyin": "xiǎo tù dài zhe yuè guāng huí jiā le", "hanzi": "小兔带着一路月光回家，很快做了一个亮晶晶的梦。" }
+  ]
+}

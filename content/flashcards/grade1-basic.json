@@ -1,0 +1,18 @@
+{
+  "deckId": "grade1-basic",
+  "deckName": "一年级基础字",
+  "cards": [
+    { "hz": "人", "py": "rén", "emoji": "🧍" },
+    { "hz": "大", "py": "dà", "emoji": "🐘" },
+    { "hz": "小", "py": "xiǎo", "emoji": "🐜" },
+    { "hz": "上", "py": "shàng", "emoji": "⬆️" },
+    { "hz": "下", "py": "xià", "emoji": "⬇️" },
+    { "hz": "日", "py": "rì", "emoji": "☀️" },
+    { "hz": "月", "py": "yuè", "emoji": "🌙" },
+    { "hz": "山", "py": "shān", "emoji": "⛰️" },
+    { "hz": "水", "py": "shuǐ", "emoji": "💧" },
+    { "hz": "火", "py": "huǒ", "emoji": "🔥" },
+    { "hz": "木", "py": "mù", "emoji": "🌳" },
+    { "hz": "田", "py": "tián", "emoji": "🌾" }
+  ]
+}

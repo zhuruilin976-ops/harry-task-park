@@ -1,0 +1,14 @@
+{
+  "deckId": "grade1-nature",
+  "deckName": "自然万物",
+  "cards": [
+    { "hz": "云", "py": "yún", "emoji": "☁️" },
+    { "hz": "雨", "py": "yǔ", "emoji": "🌧️" },
+    { "hz": "风", "py": "fēng", "emoji": "🌬️" },
+    { "hz": "花", "py": "huā", "emoji": "🌸" },
+    { "hz": "草", "py": "cǎo", "emoji": "🌿" },
+    { "hz": "鸟", "py": "niǎo", "emoji": "🐦" },
+    { "hz": "鱼", "py": "yú", "emoji": "🐟" },
+    { "hz": "虫", "py": "chóng", "emoji": "🐛" }
+  ]
+}

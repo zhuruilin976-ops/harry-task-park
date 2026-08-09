@@ -1,0 +1,13 @@
+{
+  "storyId": "zhongzi-lixian",
+  "name": "小种子的旅行",
+  "emoji": "🌱",
+  "subtitle": "关于耐心、风雨和长大的故事",
+  "pages": [
+    { "emoji": "🍃", "pinyin": "yí kē xiǎo zhǒng zi zuò shàng le fēng de fēi chuán", "hanzi": "一颗小种子坐上风的飞船，离开了熟悉的大树。" },
+    { "emoji": "🪨", "pinyin": "tā luò zài yí kuài shí tou páng", "hanzi": "它落在一块石头旁，泥土又黑又安静。" },
+    { "emoji": "🌧️", "pinyin": "yǔ shuǐ gěi le tā dì yì kǒu shuǐ", "hanzi": "雨水给了它第一口水，太阳送来暖暖的被子。" },
+    { "emoji": "🌿", "pinyin": "xiǎo zhǒng zi màn màn cháng chū le lǜ yá", "hanzi": "小种子耐心等待，慢慢长出一枚嫩绿的新芽。" },
+    { "emoji": "🌻", "pinyin": "tā zhōng yú kāi chū le huā", "hanzi": "它终于开出一朵小花，也成了另一颗种子眼里的远方。" }
+  ]
+}

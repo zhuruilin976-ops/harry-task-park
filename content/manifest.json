@@ -1,0 +1,6 @@
+{
+  "flashcardDecks": ["grade1-basic", "grade1-nature"],
+  "stories": ["naixi-yitian", "yueliang-tuzi", "zhongzi-lixian"],
+  "mathLevelSet": "config",
+  "traceTargetSet": "default"
+}

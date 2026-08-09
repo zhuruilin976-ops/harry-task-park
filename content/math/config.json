@@ -1,0 +1,9 @@
+{
+  "levels": [
+    { "id": "grade1-easy", "name": "一年级 · 入门", "maxSum": 10, "allowSubtract": false, "allowMultiply": false },
+    { "id": "grade1-standard", "name": "一年级 · 标准", "maxSum": 20, "allowSubtract": true, "allowMultiply": false },
+    { "id": "grade1-hard", "name": "一年级 · 挑战", "maxSum": 50, "allowSubtract": true, "allowMultiply": false },
+    { "id": "grade2-multiply", "name": "二年级 · 乘法预习", "maxSum": 100, "allowSubtract": true, "allowMultiply": true, "maxFactor": 9 }
+  ],
+  "questionsPerRound": 8
+}
