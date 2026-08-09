@@ -1,10 +1,14 @@
 {
   "setId": "default",
-  "name": "一年级常用字",
+  "name": "一年级常用字和数字",
   "targets": [
-    { "hz": "一", "py": "yī" }, { "hz": "二", "py": "èr" }, { "hz": "三", "py": "sān" },
-    { "hz": "人", "py": "rén" }, { "hz": "大", "py": "dà" }, { "hz": "天", "py": "tiān" },
-    { "hz": "山", "py": "shān" }, { "hz": "水", "py": "shuǐ" }, { "hz": "日", "py": "rì" },
-    { "hz": "月", "py": "yuè" }, { "hz": "木", "py": "mù" }, { "hz": "火", "py": "huǒ" }
+    { "hz": "一", "py": "yī", "type": "character" }, { "hz": "二", "py": "èr", "type": "character" }, { "hz": "三", "py": "sān", "type": "character" },
+    { "hz": "人", "py": "rén", "type": "character" }, { "hz": "大", "py": "dà", "type": "character" }, { "hz": "天", "py": "tiān", "type": "character" },
+    { "hz": "山", "py": "shān", "type": "character" }, { "hz": "水", "py": "shuǐ", "type": "character" }, { "hz": "日", "py": "rì", "type": "character" },
+    { "hz": "月", "py": "yuè", "type": "character" }, { "hz": "木", "py": "mù", "type": "character" }, { "hz": "火", "py": "huǒ", "type": "character" },
+    { "hz": "0", "py": "líng", "type": "number" }, { "hz": "1", "py": "yī", "type": "number" }, { "hz": "2", "py": "èr", "type": "number" },
+    { "hz": "3", "py": "sān", "type": "number" }, { "hz": "4", "py": "sì", "type": "number" }, { "hz": "5", "py": "wǔ", "type": "number" },
+    { "hz": "6", "py": "liù", "type": "number" }, { "hz": "7", "py": "qī", "type": "number" }, { "hz": "8", "py": "bā", "type": "number" },
+    { "hz": "9", "py": "jiǔ", "type": "number" }
   ]
 }

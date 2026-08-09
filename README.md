@@ -23,6 +23,8 @@ npm run preview
 - 数学难度：只需编辑 `content/math/config.json`。引擎支持 `allowSubtract`、`allowMultiply` 与 `maxFactor`。
 - 描红字集：编辑 `content/trace/targets.json`。
 
+描红目标支持 `type: "character"` 和 `type: "number"`，数字目标会在应用内单独显示为“数字”分组。
+
 游戏引擎不会写死字卡、故事或难度内容。应用内自建内容另存于 IndexedDB，不会被版本更新覆盖，可在家长模式导出或导入 JSON 备份。
 
 ## 发布
